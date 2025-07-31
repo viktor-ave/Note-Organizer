@@ -42,7 +42,7 @@ export default function NoteOrganizer() {
         {
           id: crypto.randomUUID(),
           title: 'Welcome to To-Do List',
-          content: 'This is your first task. You can edit, delete, or add new tasks.',
+          content: 'This is your first note. You can edit, delete, or add new notess.',
           tags: ['welcome', 'getting-started', 'tutorial'],
           createdAt: new Date(),
           updatedAt: new Date()
@@ -50,7 +50,7 @@ export default function NoteOrganizer() {
         {
           id: crypto.randomUUID(),
           title: 'How to use tags',
-          content: 'Add tags to organize your tasks. You can filter by tags later.',
+          content: 'Add tags to organize your notes. You can filter by tags later.',
           tags: ['tips', 'organization', 'tutorial'],
           createdAt: new Date(Date.now() - 86400000), // Yesterday
           updatedAt: new Date(Date.now() - 86400000)
@@ -58,7 +58,7 @@ export default function NoteOrganizer() {
         {
           id: crypto.randomUUID(),
           title: 'Search functionality',
-          content: 'Use the search bar to find tasks by keywords in title or content.',
+          content: 'Use the search bar to find notes by keywords in title or content.',
           tags: ['search', 'features', 'tutorial'],
           createdAt: new Date(Date.now() - 172800000), // 2 days ago
           updatedAt: new Date(Date.now() - 172800000)
@@ -179,7 +179,7 @@ export default function NoteOrganizer() {
       {/* Header */}
       <header className="mb-8">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-4">
-          <h1 className="text-3xl font-bold text-gray-800">To-Do List</h1>
+          <h1 className="text-3xl font-bold text-gray-800">Note Organizer</h1>
           
           <div className="relative w-full md:w-auto">
             <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
